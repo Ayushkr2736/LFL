@@ -1,4 +1,6 @@
 import Auth from "../models/authModel.js";
+import jwt from "jsonwebtoken";
+
 
 const signup = async (req, res) => {
     try {
